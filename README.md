@@ -7,11 +7,11 @@ I'm a student passionate about technology, programming, physics, and problem-sol
 
 🎯 Goals
 
-Build impactful real-world projects
-Contribute to open-source software
-Participate in national and international hackathons
-Master software engineering fundamentals
-Pursue higher education in technology and science
+* Build impactful real-world projects
+* Contribute to open-source software
+* Participate in national and international hackathons
+* Master software engineering fundamentals
+* Pursue higher education in technology and science  
 
 ---
 
